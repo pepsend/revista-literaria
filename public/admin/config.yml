@@ -46,7 +46,7 @@ collections:
           - "Artículo"
       - label: "Contenido"
         name: "body"
-        widget: "markdown"
+        widget: "richtext"
         hint: "Usa el interruptor «Rich Text» (arriba a la derecha del editor) para el modo visual: negrita, cursiva, títulos, citas, listas, enlaces e insertar imágenes entre párrafos con el botón +."
         modes:
           - rich_text
@@ -103,7 +103,7 @@ collections:
       - { label: "Bajada breve para el Home", name: "summary", widget: "text", required: false, hint: "Resumen breve (1 a 2 líneas) para la gaceta del Home." }
       - label: "Contenido completo"
         name: "body"
-        widget: "markdown"
+        widget: "richtext"
         hint: "Texto íntegro de la nota o comunicado de prensa. Puedes usar el interruptor «Rich Text» arriba a la derecha para alternar entre edición visual y Markdown."
         modes:
           - rich_text
@@ -134,4 +134,4 @@ collections:
     summary: "{{name}}"
     fields:
       - { label: "Nombre", name: "name", widget: "string" }
-      - { label: "Biografía", name: "body", widget: "markdown", required: false, hint: "Bio breve que aparece automáticamente al final de cada texto de este autor. Puedes incluir enlaces." }
+      - { label: "Biografía", name: "body", widget: "richtext", required: false, hint: "Bio breve que aparece automáticamente al final de cada texto de este autor. Puedes incluir enlaces." }
