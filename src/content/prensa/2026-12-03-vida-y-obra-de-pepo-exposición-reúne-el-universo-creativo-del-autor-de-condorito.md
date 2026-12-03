@@ -4,11 +4,11 @@ title: "Vida y obra de Pepo: EXPOSICIÓN REÚNE EL UNIVERSO CREATIVO DEL AUTOR D
 type: Evento
 date: 2026-12-02T21:18:00.000-03:00
 eventDates: 2 Dic 2026 al 30 May 2027 Lu a Do— 10 a 20 h
-location: GAM
-link: Más info y entradas en gam.cl
-heroImage: ""
+location: Centro GAM
+link: Más información y entradas en gam.cl
+heroImage: /uploads/unnamed.jpg
 imagePosition: 50% 50%
-authorImage: /uploads/unnamed.jpg
+authorImage: ""
 summary: "\n"
 carousel:
   - image: /uploads/unnamed-1-.jpg
