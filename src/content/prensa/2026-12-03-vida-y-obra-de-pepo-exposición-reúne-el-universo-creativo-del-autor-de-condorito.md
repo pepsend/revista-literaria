@@ -19,12 +19,8 @@ carousel:
   - image: /uploads/unnamed-6-.jpg
   - image: /uploads/unnamed-7-.jpg
 ---
-
-
 * **“Pepo: antes y después de Condorito” recorre la vida y el legado del caricaturista conocido como Pepo, revelando las múltiples facetas de uno de los artistas más relevantes de la cultura gráfica y popular latinoamericana del siglo XX.**
 * **La muestra podrá visitarse en la sala de Artes Visuales GAM, de lunes a domingo, hasta el 30 de mayo de 2027 con entrada liberada.**
-
-
 
 “Pepo: Antes y después de Condorito” propone descubrir la obra de René Ríos Boettiger (1911–2000), Pepo, creador del icónico personaje y uno de los grandes dibujantes que ha tenido Chile, a través de las transformaciones sociales, culturales y comunicacionales de su época.\
 \
@@ -44,4 +40,7 @@ La exhibición invita a públicos de distintas edades a descubrir y redescubrir 
 \
 “La curadoría presenta esta exposición como parte del resguardo y la revisión de nuestro patrimonio visual, e invita al público a recorrerla desde una mirada crítica, sustentada en los estándares actuales”, finalizan Bustos y Vergara.
 
-“Pepo: antes y después de Condorito” es una producción entre GAM y BBO en colaboración con Fundación Pepo, Mes del diseño Mincap, Biblioteca Nacional, Cineteca Nacional de Chile y Museo del Juguete UC. Además, cuenta con el auspicio de Copec y Sokina.
+“Pepo: antes y después de Condorito” es una producción entre GAM y BBO en colaboración con Fundación Pepo, Mes del diseño Mincap, Biblioteca Nacional, Cineteca Nacional de Chile y Museo del Juguete UC. Además, cuenta con el auspicio de Copec y Sokina.\
+\
+---\
+**Prensa:** Comunicaciones GAM - Christian Ellwanger
