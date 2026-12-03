@@ -1,6 +1,6 @@
 ---
 title: LA RE-SENTIDA CONVIERTE LA DERROTA EN UN CARNAVAL
-type: Lanzamiento
+type: Evento
 date: 2026-12-03T14:57:00.000-03:00
 author: Marco Layera
 eventDates: 04 al 12 de diciembre
