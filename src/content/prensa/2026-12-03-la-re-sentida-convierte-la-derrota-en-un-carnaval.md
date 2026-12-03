@@ -7,7 +7,7 @@ eventDates: 04 al 12 de diciembre
 location: Teatro La Re-sentida
 link: https://ticketplus.cl/
 heroImage: /uploads/photo-2026-11-30-18-29-06-1-.jpg
-imagePosition: 50% 50%
+imagePosition: 49% 30%
 authorBio: ""
 summary: |
   Coproducción en los 25 años de Matucana 100
